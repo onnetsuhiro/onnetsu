@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Paradise - 猫の可愛さ発信基地</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'M PLUS Rounded 1c', sans-serif;
+            background-color: #fff9f0;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(255, 250, 240, 0.8), rgba(255, 250, 240, 0.8)), 
+                        url('https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .cat-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        .meow-popup {
+            display: none;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 50;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-40">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-orange-500 flex items-center gap-2">
+                <span>🐾</span> Cat Paradise
+            </h1>
+            <nav class="hidden md:flex gap-6 text-gray-600 font-medium">
+                <a href="#about" class="hover:text-orange-500 transition">魅力</a>
+                <a href="#gallery" class="hover:text-orange-500 transition">ギャラリー</a>
+                <a href="#voice" class="hover:text-orange-500 transition">癒やし</a>
+                <a href="#contact" class="hover:text-orange-500 transition">連絡</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-[70vh] flex items-center justify-center text-center px-4">
+        <div class="max-w-3xl">
+            <h2 class="text-4xl md:text-6xl font-bold text-orange-600 mb-6">猫のいる生活は、<br>もっと幸せ。</h2>
+            <p class="text-lg md:text-xl text-gray-700 mb-8 leading-relaxed">
+                ふわふわの毛並み、気まぐれな性格、そして魔法のようなゴロゴロ音。<br>
+                世界で一番愛らしい生き物、猫の魅力を再発見しましょう。
+            </p>
+            <a href="#gallery" class="bg-orange-500 text-white px-8 py-3 rounded-full text-lg font-bold hover:bg-orange-600 shadow-lg transition">
+                癒やしを見る
+            </a>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 text-orange-800">猫が「最強に可愛い」理由</h3>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-orange-50 p-8 rounded-2xl text-center cat-card shadow-sm border border-orange-100">
+                    <div class="text-5xl mb-4">👀</div>
+                    <h4 class="text-xl font-bold mb-3">宝石のような瞳</h4>
+                    <p class="text-gray-600">暗闇で光り、感情に合わせて形を変える瞳。じっと見つめられるだけで心が溶けます。</p>
+                </div>
+                <div class="bg-orange-50 p-8 rounded-2xl text-center cat-card shadow-sm border border-orange-100">
+                    <div class="text-5xl mb-4">🐾</div>
+                    <h4 class="text-xl font-bold mb-3">ぷにぷにの肉球</h4>
+                    <p class="text-gray-600">触れるだけでストレスが消える魔法のクッション。ポップコーンのような香りがするとも言われます。</p>
+                </div>
+                <div class="bg-orange-50 p-8 rounded-2xl text-center cat-card shadow-sm border border-orange-100">
+                    <div class="text-5xl mb-4">🐈</div>
+                    <h4 class="text-xl font-bold mb-3">究極のツンデレ</h4>
+                    <p class="text-gray-600">自由奔放かと思えば、ふとした瞬間に甘えてくる。そのギャップに抗える人はいません。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-16 bg-orange-50">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold text-center mb-12 text-orange-800">癒やしのフォトギャラリー</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="aspect-square overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="スタイリッシュな猫" class="w-full h-full object-cover hover:scale-110 transition duration-500" onerror="this.src='https://via.placeholder.com/500x500?text=Cute+Cat+1'">
+                </div>
+                <div class="aspect-square overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1495360010541-f48722b34f7d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="おすまし猫" class="w-full h-full object-cover hover:scale-110 transition duration-500" onerror="this.src='https://via.placeholder.com/500x500?text=Cute+Cat+2'">
+                </div>
+                <div class="aspect-square overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="寝ている猫" class="w-full h-full object-cover hover:scale-110 transition duration-500" onerror="this.src='https://via.placeholder.com/500x500?text=Cute+Cat+3'">
+                </div>
+                <div class="aspect-square overflow-hidden rounded-xl shadow-md">
+                    <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="子猫" class="w-full h-full object-cover hover:scale-110 transition duration-500" onerror="this.src='https://via.placeholder.com/500x500?text=Cute+Cat+4'">
+                </div>
+            </div>
+            <p class="text-center mt-8 text-gray-500">※ 画像はイメージです。本物の猫はもっと可愛いです。</p>
+        </div>
+    </section>
+
+    <!-- Interactive Voice Section -->
+    <section id="voice" class="py-20 text-center">
+        <div class="container mx-auto px-4">
+            <h3 class="text-3xl font-bold mb-8">疲れた時は、猫を呼びましょう</h3>
+            <button onclick="meow()" class="bg-white border-4 border-orange-400 text-orange-500 w-32 h-32 rounded-full text-4xl shadow-xl hover:scale-110 active:scale-95 transition-all outline-none">
+                🐱
+            </button>
+            <p class="mt-4 text-orange-600 font-bold">↑ タップしてみて！</p>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact" class="py-16 bg-white border-t border-orange-100">
+        <div class="container mx-auto px-4 max-w-xl">
+            <h3 class="text-3xl font-bold text-center mb-8">猫好き仲間になりませんか？</h3>
+            <form class="space-y-4" onsubmit="event.preventDefault(); showThanks();">
+                <div>
+                    <label class="block text-sm font-bold text-gray-700 mb-1">お名前（飼い主名）</label>
+                    <input type="text" class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-orange-300 outline-none" placeholder="猫野 タマ" required>
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-gray-700 mb-1">メッセージ</label>
+                    <textarea class="w-full px-4 py-2 border rounded-lg focus:ring-2 focus:ring-orange-300 outline-none h-32" placeholder="あなたの愛猫について教えてください！"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-orange-500 text-white py-3 rounded-lg font-bold hover:bg-orange-600 transition">
+                    送信する
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-gray-400 py-8 text-center">
+        <div class="container mx-auto px-4">
+            <p>© 2024 Cat Paradise. All Rights Reserved.</p>
+            <p class="text-sm mt-2">すべての猫が幸せに暮らせますように。</p>
+        </div>
+    </footer>
+
+    <!-- Meow Message Box -->
+    <div id="meow-box" class="meow-popup bg-white border-2 border-orange-400 p-6 rounded-2xl shadow-2xl text-center">
+        <h4 id="meow-text" class="text-2xl font-bold text-orange-600 mb-4">ニャーン！</h4>
+        <button onclick="closeMeow()" class="text-sm text-gray-500 hover:underline">閉じる</button>
+    </div>
+
+    <!-- Script -->
+    <script>
+        const meowTexts = [
+            "ニャーン！",
+            "ゴロゴロゴロ...",
+            "ニャッ？",
+            "フミフミ...",
+            "おやつ、まだ？",
+            "なでていいよ。"
+        ];
+
+        function meow() {
+            const box = document.getElementById('meow-box');
+            const text = document.getElementById('meow-text');
+            text.innerText = meowTexts[Math.floor(Math.random() * meowTexts.length)];
+            box.style.display = 'block';
+        }
+
+        function closeMeow() {
+            document.getElementById('meow-box').style.display = 'none';
+        }
+
+        function showThanks() {
+            const box = document.getElementById('meow-box');
+            const text = document.getElementById('meow-text');
+            text.innerText = "メッセージありがとうニャ！";
+            box.style.display = 'block';
+        }
+    </script>
+</body>
+</html>
